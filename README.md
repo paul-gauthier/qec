@@ -1,7 +1,7 @@
 # qec
 
 This repo contains the circuits, raw data and code needed to reproduce every number in my blog post
-[Half a millisecond of quantum memory in the cloud](https://paulg.info/).
+[Half a millisecond of quantum memory in the cloud](https://paulg.info/2026/12/04/qec/).
 
 You only need [uv](https://docs.astral.sh/uv/) installed.
 
