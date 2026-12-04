@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these circuits, data or code, please cite this repository."
+title: "qec: a walking surface-code memory on ibm_phoenix"
+type: software
+authors:
+  - family-names: Gauthier
+    given-names: Paul
+repository-code: "https://github.com/paul-gauthier/qec"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+version: 1.0.0

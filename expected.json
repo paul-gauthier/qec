@@ -1,0 +1,1625 @@
+{
+ "what": "Each number of the blog post, with its value, its 1 sigma error and the runs it comes from. The values were made by the research code that this repository was written to replace; reproduce.py must give them again.",
+ "decoder": {
+  "noise_scale": 1.5,
+  "shrink": 0.15,
+  "boundary_rule": "max",
+  "folds": 5,
+  "seed": 42
+ },
+ "precision": "The research code kept the logical error probability of each run, and its error, to five decimals. So a derived value agrees to about three significant digits, and its error to about two. The counts in logical_errors are exact.",
+ "numbers_from_other_work": "not in this file; the README lists them with their sources",
+ "logical_errors": {
+  "dec1_a/black_5x3_Z_r75_36q": [
+   417,
+   2000
+  ],
+  "dec1_a/black_7x3_Z_r150_50q": [
+   703,
+   2000
+  ],
+  "dec1_a/walking_7x3_Z_r150": [
+   540,
+   2000
+  ],
+  "dec1_a/walking_7x3_Z_r250": [
+   754,
+   2000
+  ],
+  "dec1_a/white_5x3_Z_r75_36q": [
+   431,
+   2000
+  ],
+  "dec1_a/white_7x3_Z_r150_50q": [
+   588,
+   2000
+  ],
+  "dec1_b/black_7x3_Z_r150_50q": [
+   1659,
+   5000
+  ],
+  "dec1_b/walking_7x3_Z_r150": [
+   968,
+   5000
+  ],
+  "dec1_b/white_7x3_Z_r150_50q": [
+   929,
+   5000
+  ],
+  "dec1_c/walking_5x3_Z_r150": [
+   1459,
+   4500
+  ],
+  "dec1_c/walking_7x3_Z_r250": [
+   1236,
+   4500
+  ],
+  "dec1_c/white_7x3_Z_r250_50q": [
+   1284,
+   4500
+  ],
+  "nov30_a/black_5x3_Z_r150_29q": [
+   895,
+   2800
+  ],
+  "nov30_a/black_5x3_Z_r250_29q": [
+   1208,
+   2800
+  ],
+  "nov30_a/black_5x3_Z_r25_29q": [
+   180,
+   2800
+  ],
+  "nov30_a/black_5x3_Z_r75_29q": [
+   537,
+   2800
+  ],
+  "nov30_a/black_7x3_Z_r150_41q": [
+   917,
+   2800
+  ],
+  "nov30_a/black_7x3_Z_r250_41q": [
+   1161,
+   2800
+  ],
+  "nov30_a/black_7x3_Z_r25_41q": [
+   130,
+   2800
+  ],
+  "nov30_a/black_7x3_Z_r75_41q": [
+   528,
+   2800
+  ],
+  "nov30_a/walking_5x3_Z_r150": [
+   870,
+   2800
+  ],
+  "nov30_a/walking_5x3_Z_r25": [
+   199,
+   2800
+  ],
+  "nov30_a/walking_5x3_Z_r250": [
+   1143,
+   2800
+  ],
+  "nov30_a/walking_5x3_Z_r75": [
+   550,
+   2800
+  ],
+  "nov30_a/walking_7x3_Z_r150": [
+   579,
+   2800
+  ],
+  "nov30_a/walking_7x3_Z_r25": [
+   118,
+   2800
+  ],
+  "nov30_a/walking_7x3_Z_r250": [
+   831,
+   2800
+  ],
+  "nov30_a/walking_7x3_Z_r75": [
+   306,
+   2800
+  ],
+  "nov30_b/walking_3x5_X_r150": [
+   922,
+   2600
+  ],
+  "nov30_b/walking_3x5_X_r25": [
+   222,
+   2600
+  ],
+  "nov30_b/walking_3x5_X_r250": [
+   1191,
+   2600
+  ],
+  "nov30_b/walking_3x5_X_r75": [
+   685,
+   2600
+  ],
+  "nov30_b/walking_3x7_X_r150": [
+   706,
+   2600
+  ],
+  "nov30_b/walking_3x7_X_r25": [
+   153,
+   2600
+  ],
+  "nov30_b/walking_3x7_X_r250": [
+   960,
+   2600
+  ],
+  "nov30_b/walking_3x7_X_r350": [
+   1112,
+   2600
+  ],
+  "nov30_b/walking_3x7_X_r75": [
+   403,
+   2600
+  ],
+  "nov30_b/walking_7x3_Z_r350": [
+   912,
+   2600
+  ],
+  "nov30_c/black_7x3_Z_r150_41q": [
+   931,
+   2800
+  ],
+  "nov30_c/black_7x3_Z_r15_41q": [
+   64,
+   2800
+  ],
+  "nov30_c/black_7x3_Z_r250_41q": [
+   1225,
+   2800
+  ],
+  "nov30_c/black_7x3_Z_r5_41q": [
+   12,
+   2800
+  ],
+  "nov30_c/black_7x3_Z_r75_41q": [
+   580,
+   2800
+  ],
+  "nov30_c/walking_7x3_Z_r150": [
+   724,
+   2800
+  ],
+  "nov30_c/walking_7x3_Z_r250": [
+   980,
+   2800
+  ],
+  "nov30_c/white_7x3_Z_r150_41q": [
+   766,
+   2800
+  ],
+  "nov30_c/white_7x3_Z_r75_41q": [
+   470,
+   2800
+  ]
+ },
+ "entries": [
+  {
+   "key": "longest_run_rounds",
+   "post": "for up to 350 rounds of error correction",
+   "value": 350,
+   "se": null,
+   "units": "rounds",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "the deepest circuit"
+  },
+  {
+   "key": "longest_run_time_us",
+   "post": "which is a little over 0.6 ms",
+   "value": 600.5649999999999,
+   "se": null,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "R t_cyc"
+  },
+  {
+   "key": "best_run_T_L_us",
+   "post": "In my best run it was 538 us",
+   "value": 538.1773407164667,
+   "se": 19.927222647470227,
+   "units": "us",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "single depth, R = 250: T_L = -R t_cyc / ln(1 - 2 p_L)"
+  },
+  {
+   "key": "best_T2_cpmg_us",
+   "post": "an echo-protected coherence time T2 of about 295 us",
+   "value": 295.44396459258525,
+   "se": 36.492589024541736,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "census"
+    }
+   ],
+   "how": "the largest T2 with CPMG of the 119-qubit census (qubit 55)"
+  },
+  {
+   "key": "best_run_over_best_T2",
+   "post": "The logical qubit outlived it 1.8 times over",
+   "value": 1.8215885420391265,
+   "se": 0.2348907451576028,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "T_L of the best run over the best T2,CPMG"
+  },
+  {
+   "key": "round_time_us",
+   "post": "Figure 1: at 1.7 us per round",
+   "value": 1.716,
+   "se": null,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    }
+   ],
+   "how": "ALAP cycle time of the walking (7,3) Z circuit"
+  },
+  {
+   "key": "fig1_Z_L_R25",
+   "post": "Figure 1: longest run, <Z_L> at 25 rounds",
+   "value": 0.91572,
+   "se": 0.0076,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, blue point)"
+  },
+  {
+   "key": "fig1_Z_L_R75",
+   "post": "Figure 1: longest run, <Z_L> at 75 rounds",
+   "value": 0.78142,
+   "se": 0.0118,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, blue point)"
+  },
+  {
+   "key": "fig1_Z_L_R150",
+   "post": "Figure 1: longest run, <Z_L> at 150 rounds",
+   "value": 0.5864199999999999,
+   "se": 0.0153,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, blue point)"
+  },
+  {
+   "key": "fig1_Z_L_R250",
+   "post": "Figure 1: longest run, <Z_L> at 250 rounds",
+   "value": 0.40642,
+   "se": 0.01726,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, blue point)"
+  },
+  {
+   "key": "fig1_Z_L_R350",
+   "post": "Figure 1: longest run, <Z_L> at 350 rounds",
+   "value": 0.29845999999999995,
+   "se": 0.01872,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, blue point)"
+  },
+  {
+   "key": "longest_run_T_L_us",
+   "post": "Figure 1 legend: Longest run, Nov 30: T_L = 488 us",
+   "value": 487.816523269994,
+   "se": 16.320286979019272,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "the same fit (Figure 1 legend)"
+  },
+  {
+   "key": "longest_run_fit_A",
+   "post": "Figure 1: the fitted decay starts at A",
+   "value": 1.0026806958392986,
+   "se": null,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "the same fit"
+  },
+  {
+   "key": "best_run_Z_L",
+   "post": "Figure 1: The orange point is the best run, on December 1, at 250 rounds",
+   "value": 0.45065999999999995,
+   "se": 0.0133,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "<Z_L> = 1 - 2 p_L (Figure 1, orange point)"
+  },
+  {
+   "key": "best_run_time_us",
+   "post": "Figure 1: the time of the best-run point",
+   "value": 428.95,
+   "se": null,
+   "units": "us",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "R t_cyc"
+  },
+  {
+   "key": "x_T_L_us",
+   "post": "it reached T_L = 324 us",
+   "value": 323.8318270175488,
+   "se": 11.458610130007159,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r25"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r350"
+    }
+   ],
+   "how": "fit over R = 25-350, (3,7) X"
+  },
+  {
+   "key": "x_T_L_over_best_T2",
+   "post": "just past the best physical qubit",
+   "value": 1.096085436925781,
+   "se": 0.14083186474462553,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r25"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r350"
+    }
+   ],
+   "how": "T_L of the X fit over the best T2,CPMG"
+  },
+  {
+   "key": "longest_run_eps_pct",
+   "post": "a logical error rate eps_L of 0.18% per 1.7 us round",
+   "value": 0.17557680540595172,
+   "se": 0.005863735083649184,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "fit of 1 - 2 p_L = A (1 - 2 eps)^R over R = 25-350"
+  },
+  {
+   "key": "lambda_walk_Z_nov30",
+   "post": "reduced eps_L by a factor of Lambda ~ 2 in both orientations: Z, Nov 30",
+   "value": 1.893867308297427,
+   "se": 0.1067478869945207,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r250"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "eps fit of (5,3) over eps fit of (7,3), R = 25-250"
+  },
+  {
+   "key": "lambda_walk_X_nov30",
+   "post": "reduced eps_L by a factor of Lambda ~ 2 in both orientations: X, Nov 30",
+   "value": 1.795983479296654,
+   "se": 0.08967439518367362,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r25"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r25"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r350"
+    }
+   ],
+   "how": "eps fit of (3,5) over R = 25-250, over eps fit of (3,7) over R = 25-350"
+  },
+  {
+   "key": "lambda_walk_Z_dec1",
+   "post": "reduced eps_L by a factor of Lambda ~ 2 in both orientations: Z, Dec 1, with the best run",
+   "value": 2.181821463430114,
+   "se": 0.11544076848611293,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_5x3_Z_r150"
+    },
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "single-depth eps of (5,3) at R = 150 over the best run"
+  },
+  {
+   "key": "lambda_walk_Z_between_R150_R250",
+   "post": "The larger code still had that advantage hundreds of rounds into a run: Z, rounds 150 to 250",
+   "value": 1.9705126697104436,
+   "se": 0.403230968252448,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r250"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "eps between R = 150 and R = 250, d = 5 over d = 7"
+  },
+  {
+   "key": "lambda_walk_X_between_R150_R250",
+   "post": "The larger code still had that advantage hundreds of rounds into a run: X, rounds 150 to 250",
+   "value": 2.2213503658981755,
+   "se": 0.5382812279938944,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r150"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r250"
+    }
+   ],
+   "how": "eps between R = 150 and R = 250, d = 5 over d = 7"
+  },
+  {
+   "key": "lambda_walk_Z_between_R75_R250",
+   "post": "The larger code still had that advantage hundreds of rounds into a run: Z, rounds 75 to 250",
+   "value": 1.8268494241599185,
+   "se": 0.2023763852866341,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r250"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "eps between R = 75 and R = 250, d = 5 over d = 7"
+  },
+  {
+   "key": "lambda_walk_X_between_R75_R250",
+   "post": "The larger code still had that advantage hundreds of rounds into a run: X, rounds 75 to 250",
+   "value": 1.7798132652820275,
+   "se": 0.27791140984277285,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x5_X_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r75"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_3x7_X_r250"
+    }
+   ],
+   "how": "eps between R = 75 and R = 250, d = 5 over d = 7"
+  },
+  {
+   "key": "placement_ratio_dec1_7x3_r150",
+   "post": "one of them had 2.3 times the eps_L of the other",
+   "value": 2.340163652883886,
+   "se": 0.12219742972608236,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "black_7x3_Z_r150_50q"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "eps with data on black over eps with data on white",
+   "z": 16.90313040769009
+  },
+  {
+   "key": "placement_ratio_nov30_evening_7x3_r75",
+   "post": "Earlier runs also showed the same placement performing worse: Nov 30 evening, 75 rounds",
+   "value": 1.3065963621087537,
+   "se": 0.09293884509864918,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r75_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "white_7x3_Z_r75_41q"
+    }
+   ],
+   "how": "eps with data on black over eps with data on white",
+   "z": 3.77066706286905
+  },
+  {
+   "key": "placement_ratio_nov30_evening_7x3_r150",
+   "post": "Earlier runs also showed the same placement performing worse: Nov 30 evening, 150 rounds",
+   "value": 1.3791539993092812,
+   "se": 0.09287865639776273,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r150_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "white_7x3_Z_r150_41q"
+    }
+   ],
+   "how": "eps with data on black over eps with data on white",
+   "z": 4.809908739515702
+  },
+  {
+   "key": "placement_ratio_dec1_night_7x3_r150",
+   "post": "Earlier runs also showed the same placement performing worse: Dec 1 night, 150 rounds",
+   "value": 1.3676071676982675,
+   "se": 0.11089168763210708,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_a",
+     "circuit": "black_7x3_Z_r150_50q"
+    },
+    {
+     "job": "dec1_a",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "eps with data on black over eps with data on white",
+   "z": 3.8952983273826054
+  },
+  {
+   "key": "lambda_static_black_Z_nov30",
+   "post": "made almost no difference (Lambda ~ 1.1)",
+   "value": 1.065745759397047,
+   "se": 0.04132762740097443,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "black_5x3_Z_r25_29q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_5x3_Z_r75_29q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_5x3_Z_r150_29q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_5x3_Z_r250_29q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_7x3_Z_r25_41q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_7x3_Z_r75_41q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_7x3_Z_r150_41q"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "black_7x3_Z_r250_41q"
+    }
+   ],
+   "how": "eps fit of the static (5,3) over the static (7,3), data on black"
+  },
+  {
+   "key": "black_eps_R5_R15_pct",
+   "post": "its error rate was about 0.2% per round for the first dozen or so rounds",
+   "value": 0.1905416609405186,
+   "se": 0.03192760602208307,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r5_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r15_41q"
+    }
+   ],
+   "how": "eps between R = 5 and R = 15"
+  },
+  {
+   "key": "black_eps_R75_R250_pct",
+   "post": "and only rose to about 0.4% later in the run",
+   "value": 0.4393520640772697,
+   "se": 0.04309922544641758,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r75_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r250_41q"
+    }
+   ],
+   "how": "eps between R = 75 and R = 250"
+  },
+  {
+   "key": "black_rise_R75_R250_over_R5_R15",
+   "post": "This rise is similar to what Kan and colleagues saw",
+   "value": 2.3058057849848503,
+   "se": 0.44770772042647633,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r5_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r15_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r75_41q"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "black_7x3_Z_r250_41q"
+    }
+   ],
+   "how": "ratio of the two rates"
+  },
+  {
+   "key": "poor_link_use",
+   "post": "The bad placement uses one poor link between two qubits in every round",
+   "value": {
+    "black_7x3_dec1": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 150,
+     "circuit": "black_7x3_Z_r150_50q",
+     "job": "dec1_b"
+    },
+    "white_7x3_dec1": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 1,
+     "circuit": "white_7x3_Z_r150_50q",
+     "job": "dec1_b"
+    },
+    "walking_7x3": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 75,
+     "circuit": "walking_7x3_Z_r150",
+     "job": "dec1_b"
+    },
+    "black_7x3_nov30": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 150,
+     "circuit": "black_7x3_Z_r150_41q",
+     "job": "nov30_c"
+    },
+    "white_7x3_nov30_shifted": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 0,
+     "circuit": "white_7x3_Z_r150_41q",
+     "job": "nov30_c"
+    },
+    "black_5x3_dec1": {
+     "rounds": 75,
+     "rounds_with_a_cz_on_the_link": 75,
+     "circuit": "black_5x3_Z_r75_36q",
+     "job": "dec1_a"
+    },
+    "white_5x3_dec1": {
+     "rounds": 75,
+     "rounds_with_a_cz_on_the_link": 1,
+     "circuit": "white_5x3_Z_r75_36q",
+     "job": "dec1_a"
+    },
+    "black_5x3_nov30": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 150,
+     "circuit": "black_5x3_Z_r150_29q",
+     "job": "nov30_a"
+    },
+    "walking_5x3": {
+     "rounds": 150,
+     "rounds_with_a_cz_on_the_link": 75,
+     "circuit": "walking_5x3_Z_r150",
+     "job": "dec1_c"
+    }
+   },
+   "se": null,
+   "units": "rounds",
+   "runs": [],
+   "how": "rounds with a CZ on the physical pair (100, 101)"
+  },
+  {
+   "key": "poor_link_cz_error_by_job",
+   "post": "the poor link: its CZ error in the calibration of each job",
+   "value": {
+    "nov30_a": {
+     "live_cz_est": 0.0655,
+     "cz_error": 0.0655
+    },
+    "nov30_b": {
+     "live_cz_est": 0.0655,
+     "cz_error": 0.0655
+    },
+    "nov30_c": {
+     "live_cz_est": 0.0655,
+     "cz_error": 0.0655
+    },
+    "dec1_a": {
+     "live_cz_est": 0.0655,
+     "cz_error": 0.009073089193200379
+    },
+    "dec1_b": {
+     "live_cz_est": 0.072,
+     "cz_error": 0.072
+    },
+    "dec1_c": {
+     "live_cz_est": 0.072,
+     "cz_error": 0.072
+    }
+   },
+   "se": null,
+   "units": "",
+   "runs": [],
+   "how": "read from the calibration, layout and job files under data/"
+  },
+  {
+   "key": "placement_ratio_dec1_night_5x3_r75",
+   "post": "But a smaller patch that uses the same link shows no gap",
+   "value": 0.9570482381739056,
+   "se": 0.07755020685256515,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_a",
+     "circuit": "black_5x3_Z_r75_36q"
+    },
+    {
+     "job": "dec1_a",
+     "circuit": "white_5x3_Z_r75_36q"
+    }
+   ],
+   "how": "eps with data on black over eps with data on white",
+   "z": -0.5418344561047976
+  },
+  {
+   "key": "dec1_walk_eps_R150_pct",
+   "post": "did as well as a non-walking run on the good placement: walking, 150 rounds",
+   "value": 0.1629727072613052,
+   "se": 0.006061553145483231,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_white_eps_R150_pct",
+   "post": "did as well as a non-walking run on the good placement: good placement, 150 rounds",
+   "value": 0.15461989040973512,
+   "se": 0.00581688076814654,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_walk_eps_R250_pct",
+   "post": "did as well as a non-walking run on the good placement: walking, 250 rounds",
+   "value": 0.1591545801988392,
+   "se": 0.005883666125978391,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_white_eps_R250_pct",
+   "post": "did as well as a non-walking run on the good placement: good placement, 250 rounds",
+   "value": 0.16881559647621835,
+   "se": 0.006248919197572367,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "white_7x3_Z_r250_50q"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_cov10_white_over_walk_R150",
+   "post": "about 5 times lower than on the good static placement: 150 rounds",
+   "value": 4.623022151898734,
+   "se": 0.35851262787088806,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "ratio; the two bootstrap errors in quadrature"
+  },
+  {
+   "key": "dec1_cov10_white_over_walk_R250",
+   "post": "about 5 times lower than on the good static placement: 250 rounds",
+   "value": 4.92780518139993,
+   "se": 0.2785181233659196,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "white_7x3_Z_r250_50q"
+    },
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "ratio; the two bootstrap errors in quadrature"
+  },
+  {
+   "key": "dec1_black_eps_R150_pct",
+   "post": "Figure 2: logical error per round, static, data on black (0.36%)",
+   "value": 0.36183584754975184,
+   "se": 0.013103058789350721,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "black_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_white_eps_R150_pct",
+   "post": "Figure 2: logical error per round, static, data on white (0.15%)",
+   "value": 0.15461989040973512,
+   "se": 0.00581688076814654,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_walk_eps_R150_pct",
+   "post": "Figure 2: logical error per round, walking (0.16%)",
+   "value": 0.1629727072613052,
+   "se": 0.006061553145483231,
+   "units": "% per round",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "single depth"
+  },
+  {
+   "key": "dec1_cov10_black_R150",
+   "post": "Figure 2: lingering errors, lag 10, static, data on black (4.7e-3)",
+   "value": 0.004712304566055536,
+   "se": 6.903018695935472e-05,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "black_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "lag-10 bulk autocovariance, bootstrap error"
+  },
+  {
+   "key": "dec1_cov10_white_R150",
+   "post": "Figure 2: lingering errors, lag 10, static, data on white (2.0e-3)",
+   "value": 0.002000002423301339,
+   "se": 5.645506370778871e-05,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "the same"
+  },
+  {
+   "key": "dec1_cov10_walk_R150",
+   "post": "Figure 2: lingering errors, lag 10, walking (0.43e-3)",
+   "value": 0.0004326179623603821,
+   "se": 3.124783385779077e-05,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "lag-10 bulk autocovariance; error from a bootstrap over shots (200 resamples)"
+  },
+  {
+   "key": "shots_per_circuit",
+   "post": "This is repeated thousands of times",
+   "value": {
+    "min": 2000,
+    "max": 5000,
+    "all": [
+     2000,
+     2600,
+     2800,
+     4500,
+     5000
+    ]
+   },
+   "se": null,
+   "units": "shots",
+   "runs": [],
+   "how": "shots of each decoded circuit"
+  },
+  {
+   "key": "n_patch_qubits",
+   "post": "The memory used fifty physical qubits",
+   "value": 50,
+   "se": null,
+   "units": "qubits",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "qubits of the walking circuit"
+  },
+  {
+   "key": "chip_qubits",
+   "post": "a 120-qubit IBM processor",
+   "value": 120,
+   "se": null,
+   "units": "",
+   "runs": [],
+   "how": "read from the calibration, layout and job files under data/"
+  },
+  {
+   "key": "defective_qubits",
+   "post": "with some defective qubits (Figure 2, red dots)",
+   "value": [
+    17,
+    62,
+    87
+   ],
+   "se": null,
+   "units": "",
+   "runs": [],
+   "how": "read from the calibration, layout and job files under data/"
+  },
+  {
+   "key": "max_cz_on_a_measure_qubit",
+   "post": "They each run four two-qubit CZ gates with their data neighbors",
+   "value": {
+    "walking": 4,
+    "black": 4,
+    "white": 4
+   },
+   "se": null,
+   "units": "gates",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "black_7x3_Z_r150_50q"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "CZ gates on a measured qubit in the round of its measurement; the largest count"
+  },
+  {
+   "key": "walking_cz_layers_per_round",
+   "post": "with no extra layers of CZ gates: walking",
+   "value": [
+    4
+   ],
+   "se": null,
+   "units": "layers",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "CZ layers between two measure-reset layers"
+  },
+  {
+   "key": "static_cz_layers_per_round",
+   "post": "with no extra layers of CZ gates: static",
+   "value": [
+    4
+   ],
+   "se": null,
+   "units": "layers",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "black_7x3_Z_r150_50q"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "white_7x3_Z_r150_50q"
+    }
+   ],
+   "how": "the same, both static placements"
+  },
+  {
+   "key": "walking_longest_gap_between_resets",
+   "post": "Each qubit then passes through a reset every second round",
+   "value": 2,
+   "se": null,
+   "units": "rounds",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "the longest gap between two resets of one qubit"
+  },
+  {
+   "key": "walking_runs",
+   "post": "my best run: the list of walking runs that it is the best of",
+   "value": [
+    {
+     "session": "Nov 30 morning",
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150",
+     "rounds": 150,
+     "n_shots": 2800,
+     "eps_pct": 0.17759020925517954,
+     "eps_pct_se": 0.008665948976255878,
+     "T_L_us": 482.1919195540093,
+     "T_L_se_us": 23.571645635707217
+    },
+    {
+     "session": "Nov 30 morning",
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250",
+     "rounds": 250,
+     "n_shots": 2800,
+     "eps_pct": 0.17974975805559734,
+     "eps_pct_se": 0.008463141766408744,
+     "T_L_us": 476.4162191186726,
+     "T_L_se_us": 22.471503156864404
+    },
+    {
+     "session": "Nov 30 evening",
+     "job": "nov30_c",
+     "circuit": "walking_7x3_Z_r150",
+     "rounds": 150,
+     "n_shots": 2800,
+     "eps_pct": 0.24208820850404322,
+     "eps_pct_se": 0.011362794751154138,
+     "T_L_us": 353.49576572248014,
+     "T_L_se_us": 16.632215252631227
+    },
+    {
+     "session": "Nov 30 evening",
+     "job": "nov30_c",
+     "circuit": "walking_7x3_Z_r250",
+     "rounds": 250,
+     "n_shots": 2800,
+     "eps_pct": 0.24021567032388447,
+     "eps_pct_se": 0.011955617514943515,
+     "T_L_us": 356.2788116631525,
+     "T_L_se_us": 17.774887060300326
+    },
+    {
+     "session": "Dec 1 night",
+     "job": "dec1_a",
+     "circuit": "walking_7x3_Z_r150",
+     "rounds": 150,
+     "n_shots": 2000,
+     "eps_pct": 0.2581740878742411,
+     "eps_pct_se": 0.014316995110359677,
+     "T_L_us": 331.41720368930925,
+     "T_L_se_us": 18.426332322368513
+    },
+    {
+     "session": "Dec 1 night",
+     "job": "dec1_a",
+     "circuit": "walking_7x3_Z_r250",
+     "rounds": 250,
+     "n_shots": 2000,
+     "eps_pct": 0.2796995006878522,
+     "eps_pct_se": 0.017527416501220933,
+     "T_L_us": 305.8633327664477,
+     "T_L_se_us": 19.220838578378213
+    },
+    {
+     "session": "Dec 1 morning",
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150",
+     "rounds": 150,
+     "n_shots": 5000,
+     "eps_pct": 0.1629727072613052,
+     "eps_pct_se": 0.006061553145483231,
+     "T_L_us": 525.5181633149667,
+     "T_L_se_us": 19.577890656041586
+    },
+    {
+     "session": "Dec 1 morning",
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250",
+     "rounds": 250,
+     "n_shots": 4500,
+     "eps_pct": 0.1591545801988392,
+     "eps_pct_se": 0.005883666125978391,
+     "T_L_us": 538.1773407164667,
+     "T_L_se_us": 19.927222647470227
+    }
+   ],
+   "se": null,
+   "units": "us",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_c",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "dec1_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "dec1_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "single-depth T_L of every run of the walking (7,3) Z circuit at R = 150 and R = 250"
+  },
+  {
+   "key": "cost_usd",
+   "post": "spent about $400 on processor time",
+   "value": 422.4,
+   "se": null,
+   "units": "USD",
+   "runs": [],
+   "how": "sum of charge_usd in data/jobs.csv: 28 jobs, 27 of them billed, 264 billed seconds at $1.60 per second"
+  },
+  {
+   "key": "run_dates",
+   "post": "On November 30 and December 1, 2026",
+   "value": [
+    "2026-11-30",
+    "2026-12-01"
+   ],
+   "se": null,
+   "units": "",
+   "runs": [],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "chip_grid",
+   "post": "The ibm_phoenix chip is a 12 x 10 grid",
+   "value": [
+    12,
+    10
+   ],
+   "se": null,
+   "units": "rows, columns",
+   "runs": [],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "patch_size",
+   "post": "a 7 x 3 strip: distance 7 against bit flips and only distance 3 against phase flips",
+   "value": [
+    7,
+    3
+   ],
+   "se": null,
+   "units": "",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "distances_compared",
+   "post": "Increasing the distance from d = 5 to d = 7",
+   "value": [
+    5,
+    7
+   ],
+   "se": null,
+   "units": "",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_5x3_Z_r25"
+    },
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "best_run_rounds",
+   "post": "Figure 1: The orange point is the best run, on December 1, at 250 rounds",
+   "value": 250,
+   "se": null,
+   "units": "rounds",
+   "runs": [
+    {
+     "job": "dec1_c",
+     "circuit": "walking_7x3_Z_r250"
+    }
+   ],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "longest_run_depths",
+   "post": "Figure 1: measured at five depths out to 350 rounds",
+   "value": [
+    25,
+    75,
+    150,
+    250,
+    350
+   ],
+   "se": null,
+   "units": "rounds",
+   "runs": [
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r25"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r75"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r150"
+    },
+    {
+     "job": "nov30_a",
+     "circuit": "walking_7x3_Z_r250"
+    },
+    {
+     "job": "nov30_b",
+     "circuit": "walking_7x3_Z_r350"
+    }
+   ],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "fig2_rounds",
+   "post": "Figure 2: measured side by side on December 1 with 150 rounds each",
+   "value": 150,
+   "se": null,
+   "units": "rounds",
+   "runs": [
+    {
+     "job": "dec1_b",
+     "circuit": "walking_7x3_Z_r150"
+    }
+   ],
+   "how": "read from the job, circuit and layout files under data/"
+  },
+  {
+   "key": "willow_floor",
+   "post": "Measured the same way as mine, it outlived its best physical qubit more than twice over",
+   "value": 2.66,
+   "se": 0.3,
+   "units": "at the least",
+   "runs": [],
+   "how": "published numbers of arXiv:2408.13687 only; see walkmem.post.willow_floor"
+  }
+ ]
+}
